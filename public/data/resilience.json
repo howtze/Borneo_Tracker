@@ -3,7 +3,7 @@
   "meta": {
     "schemaVersion": 1,
     "updateCadence": "annual",
-    "sourceCount": 14,
+    "sourceCount": 15,
     "coverage": {
       "territories": {
         "Sabah": {
@@ -282,7 +282,7 @@
             "unit": "%",
             "score": 100.0,
             "confidence": "high",
-            "source": "World Bank",
+            "source": "STALE \u2014 retained from previous successful run; World Bank",
             "year": "2024",
             "last_updated": "2026-12-04"
           }

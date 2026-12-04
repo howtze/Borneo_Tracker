@@ -144,7 +144,6 @@ Brunei,"School enrolment (primary, gross)",2024,94.8207871800668,%,World Bank,na
 Brunei,"School enrolment (secondary, gross)",2023,91.8381544399811,%,World Bank,national,2026-12-04
 Brunei,Adult literacy,2011,96.0899963378906,%,World Bank,national,2026-12-04
 Brunei,Basic sanitation access,2024,100,%,World Bank,national,2026-12-04
-Brunei,Electricity access,2024,100,%,World Bank,national,2026-12-04
 Brunei,Tourist arrivals,2020,1071000,arrivals,World Bank,national,2026-12-04
 Brunei,Agricultural land,2024,2.90322580645161,% land,World Bank,national,2026-12-04
 Brunei,Population,2021,451721,people,World Bank,national,2026-12-04
@@ -225,18 +224,18 @@ Kalimantan Barat,"Fire alerts (VIIRS, annual)",2025,21611,count,Global Forest Wa
 Kalimantan Selatan,"Fire alerts (VIIRS, annual)",2025,1987,count,Global Forest Watch (VIIRS),satellite,2026-12-04
 Kalimantan Tengah,"Fire alerts (VIIRS, annual)",2025,3895,count,Global Forest Watch (VIIRS),satellite,2026-12-04
 Kalimantan Utara,"Fire alerts (VIIRS, annual)",2025,159,count,Global Forest Watch (VIIRS),satellite,2026-12-04
-Sabah,Active fire hotspots (24h),2026-12-03,0,detections,NASA FIRMS (VIIRS); 42/45 bbox detections spatially matched,satellite,2026-12-04
-Sarawak,Active fire hotspots (24h),2026-12-03,10,detections,NASA FIRMS (VIIRS); 42/45 bbox detections spatially matched,satellite,2026-12-04
-Brunei,Active fire hotspots (24h),2026-12-03,1,detections,NASA FIRMS (VIIRS); 42/45 bbox detections spatially matched,satellite,2026-12-04
-Kalimantan,Active fire hotspots (24h),2026-12-03,31,detections,NASA FIRMS (VIIRS); 42/45 bbox detections spatially matched,satellite,2026-12-04
-Borneo (all),Active fire hotspots (24h),2026-12-03,45,detections,NASA FIRMS (VIIRS); 42/45 bbox detections spatially matched,satellite,2026-12-04
-Sabah,"Air quality (AQI, live)",2026,29,AQI,WAQI / aqicn,city,2026-12-04
-Sarawak,"Air quality (AQI, live)",2026,36,AQI,WAQI / aqicn,city,2026-12-04
+Sabah,Active fire hotspots (24h),2026-12-04,2,detections,NASA FIRMS (VIIRS); 54/57 bbox detections spatially matched,satellite,2026-12-04
+Sarawak,Active fire hotspots (24h),2026-12-04,7,detections,NASA FIRMS (VIIRS); 54/57 bbox detections spatially matched,satellite,2026-12-04
+Brunei,Active fire hotspots (24h),2026-12-04,0,detections,NASA FIRMS (VIIRS); 54/57 bbox detections spatially matched,satellite,2026-12-04
+Kalimantan,Active fire hotspots (24h),2026-12-04,45,detections,NASA FIRMS (VIIRS); 54/57 bbox detections spatially matched,satellite,2026-12-04
+Borneo (all),Active fire hotspots (24h),2026-12-04,57,detections,NASA FIRMS (VIIRS); 54/57 bbox detections spatially matched,satellite,2026-12-04
+Sabah,"Air quality (AQI, live)",2026,32,AQI,WAQI / aqicn,city,2026-12-04
+Sarawak,"Air quality (AQI, live)",2026,38,AQI,WAQI / aqicn,city,2026-12-04
 Brunei,"Air quality (AQI, live)",2026,107,AQI,WAQI / aqicn,city,2026-12-04
 Kalimantan Barat,"Air quality (AQI, live)",2023,62,AQI,WAQI / aqicn,city,2026-12-04
-Kalimantan Timur,"Air quality (AQI, live)",2026,52,AQI,WAQI / aqicn,city,2026-12-04
-Kalimantan Tengah,"Air quality (AQI, live)",2026,9,AQI,WAQI / aqicn,city,2026-12-04
-Kalimantan,"Air quality (AQI, live)",2026,41,AQI,WAQI / aqicn (mean of 3 Kalimantan cities),city,2026-12-04
+Kalimantan Timur,"Air quality (AQI, live)",2026,62,AQI,WAQI / aqicn,city,2026-12-04
+Kalimantan Tengah,"Air quality (AQI, live)",2026,36,AQI,WAQI / aqicn,city,2026-12-04
+Kalimantan,"Air quality (AQI, live)",2026,53,AQI,WAQI / aqicn (mean of 3 Kalimantan cities),city,2026-12-04
 Sabah,UNESCO World Heritage Sites,2026,1,count,UNESCO World Heritage List (whc.unesco.org),state,2026-12-04
 Sarawak,UNESCO World Heritage Sites,2026,2,count,UNESCO World Heritage List (whc.unesco.org),state,2026-12-04
 Brunei,UNESCO World Heritage Sites,2026,0,count,UNESCO World Heritage List (whc.unesco.org),national,2026-12-04
@@ -269,3 +268,4 @@ Kalimantan,Clean water access,2025,93.24,%,"BPS Indonesia (national by-province)
 Kalimantan,Forest extent (2000),2000,49925040.0,ha,Global Forest Watch (sum of 5/5 provinces),territory,2026-12-04
 Kalimantan,Tree cover loss (cumulative),2001-2023,12059800.0,ha,Global Forest Watch (sum of 5/5 provinces),territory,2026-12-04
 Kalimantan,"Fire alerts (VIIRS, annual)",2025,27652.0,count,Global Forest Watch (VIIRS) (sum of 4/5 provinces),territory,2026-12-04
+Brunei,Electricity access,2024,100,%,STALE — retained from previous successful run; World Bank,national,2026-12-04
