@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-08T07:08:44Z",
+  "runId": "48006800591",
+  "dataVersion": "6d4c065693d5990aba9ebb01c4a74fda1c35f54e130867107335837ca297411a",
+  "files": {
+    "public/data/indicators.json": {
+      "sha256": "c8085df2ea2f0567349d61c56644fb1a470b85590d10f35d5b6afeed5f4f6c11",
+      "bytes": 112008,
+      "generatedAt": "2026-12-08"
+    },
+    "public/data/resilience.json": {
+      "sha256": "a376b1f6b44fdc05e9ba3b4ad449e02d47a7cc525c2ec22185b0712a3eb3c9b0",
+      "bytes": 13946,
+      "generatedAt": "2026-12-08"
+    },
+    "public/data/resilience_model.json": {
+      "sha256": "872f45160342e4d22997306376d672e01139df75e804fff90e837777d3928620",
+      "bytes": 14935,
+      "generatedAt": "2026-12-05"
+    },
+    "public/data/districts.json": {
+      "sha256": "41c867212b1ebec28f87c300f242ed48dade94ff944bb44662765d2fb4ab7372",
+      "bytes": 571926,
+      "generatedAt": "2026-12-08"
+    },
+    "public/data/borneo_districts.geojson": {
+      "sha256": "20f76e31c0479bbc445df78cabc00430af23b924f6cc5cb3c8d29cfb91703d54",
+      "bytes": 1029830,
+      "generatedAt": null
+    },
+    "public/data/brunei.geojson": {
+      "sha256": "c08649cfd37f1aaaf1c7499bdf4c5a984d1e5fd958ed6a13a066009cd71de005",
+      "bytes": 8923,
+      "generatedAt": null
+    }
+  },
+  "provenance": {
+    "algorithm": "rfc6962-sha256-jsonl-v1",
+    "root": "4f316abbb109dccd383195cf76441466abc9eb2b96cefbd2f3b6841dc2654d2e",
+    "entries": 944
+  }
+}
