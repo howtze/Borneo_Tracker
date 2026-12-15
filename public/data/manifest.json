@@ -1,18 +1,18 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-13T09:10:03Z",
-  "runId": "49090083530",
-  "dataVersion": "3c014a74bc24f1d05f6ba23fd9606092653e1f5bc22128e97cb27b89f62742d9",
+  "generatedAt": "2026-12-15T15:27:19Z",
+  "runId": "49573957657",
+  "dataVersion": "76eb92bbb729e98e6be2eb8d000d93e3b1b16e64c3f84cb09b4e883a3173bff7",
   "files": {
     "public/data/indicators.json": {
-      "sha256": "47cbc433b08ed72a07c48192dc45e9e2c9dc32be178881ff9800dbb71835a8fb",
-      "bytes": 112005,
-      "generatedAt": "2026-12-13"
+      "sha256": "51c032b3d7676445b92db41d0401461635b645e874d024134c48967c0b20a49b",
+      "bytes": 111943,
+      "generatedAt": "2026-12-15"
     },
     "public/data/resilience.json": {
-      "sha256": "f88c20c0bce102e362ab8e55dc53f8e3205daf009ca49624c193491c66fd7c5f",
+      "sha256": "7e48ebc07b84e53197cfd9e29737ee068ad9096bdae780d842294d9b775716fa",
       "bytes": 13946,
-      "generatedAt": "2026-12-13"
+      "generatedAt": "2026-12-15"
     },
     "public/data/resilience_model.json": {
       "sha256": "d87b047349873c47baec30ff0720debf185f96d8f2d7f80c0a9b809dfbeb77d9",
@@ -20,9 +20,9 @@
       "generatedAt": "2026-12-13"
     },
     "public/data/districts.json": {
-      "sha256": "496aecfeb8c3f073bf1bf14cae3d89707a11561b2672c15cfc4347a90298f2cf",
+      "sha256": "e852f8913e593f898e0511593fb182ef70756dfd12ac3692e712a848a991ba42",
       "bytes": 571926,
-      "generatedAt": "2026-12-13"
+      "generatedAt": "2026-12-15"
     },
     "public/data/borneo_districts.geojson": {
       "sha256": "20f76e31c0479bbc445df78cabc00430af23b924f6cc5cb3c8d29cfb91703d54",
@@ -37,7 +37,7 @@
   },
   "provenance": {
     "algorithm": "rfc6962-sha256-jsonl-v1",
-    "root": "2fbe850174f0a4a86cd2719a5c92265b03b3651d5aca521af6031cda54751d44",
-    "entries": 984
+    "root": "3984d7cba3dbbaebb0793326521f5cba12a5962a82236fb4a142e017a8483222",
+    "entries": 992
   }
 }
