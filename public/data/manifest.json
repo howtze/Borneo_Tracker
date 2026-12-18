@@ -1,28 +1,28 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-16T09:33:39Z",
-  "runId": "49763855156",
-  "dataVersion": "7fb0603e482369f94124ffa951e758e46145c643da2f09a5b986c56bc2f199ef",
+  "generatedAt": "2026-12-18T00:26:40Z",
+  "runId": "50190847653",
+  "dataVersion": "4115acda7d50d9cd940c710f0edd149412667460e022f76d64e175ad89ad3edd",
   "files": {
     "public/data/indicators.json": {
-      "sha256": "dc1e5abe032b9a4fa71d891791522acdd39c85d6e586698f0af1e355fc84d62e",
-      "bytes": 111943,
-      "generatedAt": "2026-12-16"
+      "sha256": "c6303797f211f45c517fb221236898c3767be359b34a9652e4ad6739fac3e8e6",
+      "bytes": 111999,
+      "generatedAt": "2026-12-18"
     },
     "public/data/resilience.json": {
-      "sha256": "c352ba9374558da968ca787e9dc3b7e7ccfa6da16e98abaf9edc87dd2f8e35e0",
-      "bytes": 13946,
-      "generatedAt": "2026-12-16"
+      "sha256": "4d3b975a9342a66063baceb5b24b28fdc0079fd9631d6ce74c264fa347ccd680",
+      "bytes": 13945,
+      "generatedAt": "2026-12-18"
     },
     "public/data/resilience_model.json": {
-      "sha256": "d87b047349873c47baec30ff0720debf185f96d8f2d7f80c0a9b809dfbeb77d9",
-      "bytes": 14935,
-      "generatedAt": "2026-12-13"
+      "sha256": "56b06030e0598de1607df7e77748a09eb08733ec4da1e878849ca5ae0d46a8c4",
+      "bytes": 14934,
+      "generatedAt": "2026-12-18"
     },
     "public/data/districts.json": {
-      "sha256": "fc9827a00e13b3594d90ffdb01178553857f0818d73a265e4d20359445791306",
+      "sha256": "ce3898ae1f77852b6c8345e97b48d28c1b90756b524a5102e54184ea9511363e",
       "bytes": 571926,
-      "generatedAt": "2026-12-16"
+      "generatedAt": "2026-12-18"
     },
     "public/data/borneo_districts.geojson": {
       "sha256": "20f76e31c0479bbc445df78cabc00430af23b924f6cc5cb3c8d29cfb91703d54",
@@ -37,7 +37,7 @@
   },
   "provenance": {
     "algorithm": "rfc6962-sha256-jsonl-v1",
-    "root": "ae78de14e7606d5e92ca9a38caead8767c61958a3ef071194b8b9615562bde86",
-    "entries": 1000
+    "root": "aee62540b1260c2ea5c2a9de7c485374d28f6e85474c1c18ca91f92b271ee19d",
+    "entries": 1008
   }
 }

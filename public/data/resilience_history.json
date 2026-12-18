@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16",
+  "generatedAt": "2026-12-18",
   "territories": {
     "Sabah": [
       {
@@ -1229,6 +1229,14 @@
       },
       {
         "date": "2026-12-16",
+        "index": 69.4,
+        "strict": 63.9,
+        "methodologyTag": "v1.2-canonical-fixed",
+        "isMethodologyBreak": false,
+        "sourceCommit": "1287ac4e3cb415bda1bd7eb665e04a65afd874df"
+      },
+      {
+        "date": "2026-12-18",
         "index": 69.4,
         "strict": 63.9,
         "methodologyTag": "v1.2-canonical-fixed",
@@ -2467,6 +2475,14 @@
         "strict": 65.2,
         "methodologyTag": "v1.2-canonical-fixed",
         "isMethodologyBreak": false,
+        "sourceCommit": "1287ac4e3cb415bda1bd7eb665e04a65afd874df"
+      },
+      {
+        "date": "2026-12-18",
+        "index": 70.0,
+        "strict": 65.2,
+        "methodologyTag": "v1.2-canonical-fixed",
+        "isMethodologyBreak": false,
         "sourceCommit": null
       }
     ],
@@ -3701,6 +3717,14 @@
         "strict": 60.9,
         "methodologyTag": "v1.2-canonical-fixed",
         "isMethodologyBreak": false,
+        "sourceCommit": "1287ac4e3cb415bda1bd7eb665e04a65afd874df"
+      },
+      {
+        "date": "2026-12-18",
+        "index": 78.1,
+        "strict": 61.0,
+        "methodologyTag": "v1.2-canonical-fixed",
+        "isMethodologyBreak": false,
         "sourceCommit": null
       }
     ],
@@ -4931,6 +4955,14 @@
       },
       {
         "date": "2026-12-16",
+        "index": 72.0,
+        "strict": 69.5,
+        "methodologyTag": "v1.2-canonical-fixed",
+        "isMethodologyBreak": false,
+        "sourceCommit": "1287ac4e3cb415bda1bd7eb665e04a65afd874df"
+      },
+      {
+        "date": "2026-12-18",
         "index": 72.0,
         "strict": 69.5,
         "methodologyTag": "v1.2-canonical-fixed",

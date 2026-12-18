@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13",
+  "generatedAt": "2026-12-18",
   "pillars": [
     "Food",
     "Energy",
@@ -315,10 +315,10 @@
           "pillar": "Energy"
         },
         "Adult literacy": {
-          "value": 96.0899963378906,
+          "value": 96.379997253418,
           "unit": "%",
-          "score": 90.2,
-          "year": "2011",
+          "score": 90.9,
+          "year": "2021",
           "source": "World Bank",
           "confidence": "high",
           "pillar": "Education"
@@ -363,13 +363,13 @@
       "pillarScores": {
         "Food": 7.9,
         "Energy": 100.0,
-        "Education": 90.2,
+        "Education": 90.9,
         "Shelter": 100.0,
         "Healthcare": 77.5,
         "Entertainment": 92.6
       },
-      "index": 78.0,
-      "indexStrict": 60.9,
+      "index": 78.1,
+      "indexStrict": 61.0,
       "rag": "green",
       "ragStrict": "amber",
       "weakestPillar": "Food",
